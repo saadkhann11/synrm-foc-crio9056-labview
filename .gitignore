@@ -1,0 +1,9 @@
+# LabVIEW
+*.lvlps
+*.aliases
+.*.UserState/
+*.UserState
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

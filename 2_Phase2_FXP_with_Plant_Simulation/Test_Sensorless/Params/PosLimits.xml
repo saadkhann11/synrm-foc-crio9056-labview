@@ -1,0 +1,12 @@
+<Cluster>
+<Name>pl template</Name>
+<NumElts>2</NumElts>
+<DBL>
+<Name>min</Name>
+<Val>-5.00000000000000</Val>
+</DBL>
+<DBL>
+<Name>max</Name>
+<Val>185.00000000000000</Val>
+</DBL>
+</Cluster>
