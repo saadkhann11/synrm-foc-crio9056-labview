@@ -51,4 +51,4 @@ Keep the folder structure as it is: the VIs find each other by relative path.
 ![Block diagram](docs/images/block-diagram.png)
 
 ---
-Developed by **Saad Khan**, Certified LabVIEW Developer. This is client work shared with permission; motor data has been replaced with synthetic data.
+Developed by **Saad Khan**, Certified LabVIEW Developer. Motor data has been replaced with synthetic data.
