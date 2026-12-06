@@ -59,4 +59,4 @@ Docs\SynRM_Operation_Faults_and_Parameters.md                operation, fault co
 Each part also has its own Docs folder or README.
 
 Not included: hardware tests, FPGA compilation, mechanical load model.
-Nothing has been run on the cRIO.
+
